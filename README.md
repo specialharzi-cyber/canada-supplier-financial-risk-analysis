@@ -6,6 +6,10 @@
 
 ## Project Overview
 
+## Power BI Dashboard
+
+![Canadian Supplier Financial Risk Dashboard](Power%20BI%20dashboard.png)
+
 This research examines Canadian business insolvency 
 trends from January 2021 to October 2026 and their 
 implications for procurement and supplier financial 
